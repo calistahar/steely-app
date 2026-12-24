@@ -1,0 +1,14 @@
+# Un fichier précis (partout dans le dépôt)secrets
+.env
+
+# Un fichier uniquement à la racine
+/config.local.json
+
+# Tous les fichiers d'une extension
+*.log
+
+# Un dossier entier et son contenu
+node_modules/
+
+# Exception : garder un fichier malgré une règle large
+!important.log
