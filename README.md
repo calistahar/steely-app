@@ -11,10 +11,10 @@ Sous Windows, il est recommandé d'utiliser WSL 2 et de placer le projet dans le
 
 ## Ressources du projet
 
-Ressources et Liens
-
-- Figma : [Lien Figma] (https://www.figma.com/design/tRI4vvDcYqMYHQ0VfZySci/STEELY_UI-UX_Harvel-Calista?node-id=1-4&t=Q02pckp1y32bvaVm-1)
-- Trello : [Tableau Trello] (https://trello.com/invite/b/6b23e749fa60654055af81e1/ATTIeb43dc00ae152f1e452d78aa676415ad6557240F/ux-ui-design-steely)
+| Ressources et Liens |
+|---|---|---|
+- Figma : [Pages Figma](https://www.figma.com/design/tRI4vvDcYqMYHQ0VfZySci/STEELY_UI-UX_Harvel-Calista?node-id=1-4&t=Q02pckp1y32bvaVm-1)
+- Trello : [Tableau Trello](https://trello.com/invite/b/6b23e749fa60654055af81e1/ATTIeb43dc00ae152f1e452d78aa676415ad6557240F/ux-ui-design-steely)
 
 ## Structure du projet
 
@@ -102,7 +102,3 @@ services:
 1. Créer une branche : `git checkout -b ma-fonctionnalite`
 2. Committer vos changements : `git commit -m "Description du changement"`
 3. Pousser la branche et ouvrir une demande de fusion (pull request)
-
-## Licence
-
-À compléter (par exemple MIT).
